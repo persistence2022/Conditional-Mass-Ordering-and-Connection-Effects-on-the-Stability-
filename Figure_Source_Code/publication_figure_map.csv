@@ -1,0 +1,27 @@
+AssetID,ProjectNumber,ProjectLabel,ProjectPart,JournalNumber,JournalLabel,JournalPart,SourceStem
+F01,1,Fig. 1,Main,1,Fig. 1,Main,figures/F01_workflow/F01_workflow
+F23,2,Fig. 2,Main,2,Fig. 2,Main,figures/F23_brace_order/F23_brace_order
+F20,3,Fig. 3,Main,S9,Fig. S9,Supplementary,figures/F20_fatigue_sampling/F20_fatigue_sampling
+F03,4,Fig. 4,Main,S10,Fig. S10,Supplementary,figures/F03_mass_certificates/F03_mass_certificates
+F10,5,Fig. 5,Main,3,Fig. 3,Main,figures/F10_common_mass_intervals/F10_common_mass_intervals
+F11,6,Fig. 6,Main,4,Fig. 4,Main,figures/F11_panel_selection/F11_panel_selection
+F13,7,Fig. 7,Main,5,Fig. 5,Main,figures/F13_mass_decision_geometry/F13_mass_decision_geometry
+F14,8,Fig. 8,Main,6,Fig. 6,Main,figures/F14_directional_partition/F14_directional_partition
+F15,9,Fig. 9,Main,S11,Fig. S11,Supplementary,figures/F15_comparison_modes/F15_comparison_modes
+F16,10,Fig. 10,Main,7,Fig. 7,Main,figures/F16_biaxial_response/F16_biaxial_response
+F17,11,Fig. 11,Main,8,Fig. 8,Main,figures/F17_modal_paths/F17_modal_paths
+F18,12,Fig. 12,Main,9,Fig. 9,Main,figures/F18_mechanism_controls/F18_mechanism_controls
+F21,13,Fig. 13,Main,10,Fig. 10,Main,figures/F21_restraint_map/F21_restraint_map
+F22,14,Fig. 14,Main,11,Fig. 11,Main,figures/F22_common_restraint/F22_common_restraint
+F04,S1,Fig. S1,Supplementary,S1,Fig. S1,Supplementary,figures/F04_new_domain_bounds/F04_new_domain_bounds
+F02,S2,Fig. S2,Supplementary,S2,Fig. S2,Supplementary,figures/F02_geometry_coverage/F02_geometry_coverage
+F12,S3,Fig. S3,Supplementary,S3,Fig. S3,Supplementary,figures/F12_search_and_qualification/F12_search_and_qualification
+F05,S4,Fig. S4,Supplementary,S4,Fig. S4,Supplementary,figures/F05_physical_restraint/F05_physical_restraint
+F06,S5,Fig. S5,Supplementary,S5,Fig. S5,Supplementary,figures/F06_cross_intervention/F06_cross_intervention
+F07,S6,Fig. S6,Supplementary,S6,Fig. S6,Supplementary,figures/F07_dual_axis_mechanisms/F07_dual_axis_mechanisms
+F08,S7,Fig. S7,Supplementary,S7,Fig. S7,Supplementary,figures/F08_independent_validation/F08_independent_validation
+F19,S8,Fig. S8,Supplementary,S8,Fig. S8,Supplementary,figures/F19_efficiency/F19_efficiency
+F09,S9,Fig. S9,Supplementary,S12,Fig. S12,Supplementary,figures/F09_continuous_direction/F09_continuous_direction
+F24,S10,Fig. S10,Supplementary,S13,Fig. S13,Supplementary,figures/F24_sizing_paths/F24_sizing_paths
+F25,S11,Fig. S11,Supplementary,S14,Fig. S14,Supplementary,figures/F25_axis_interaction/F25_axis_interaction
+F26,S12,Fig. S12,Supplementary,S15,Fig. S15,Supplementary,figures/F26_mode_bound/F26_mode_bound
